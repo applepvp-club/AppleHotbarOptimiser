@@ -26,7 +26,7 @@ public class MixinKeyboard {
         for (int i = 0; i < 9; i++) {
             if (client.options.hotbarKeys[i].matchesKey(input)) {
                 player.getInventory().setSelectedSlot(i);
-                player.networkHandler.sendPacket(new UpdateSelectedSlotC2SPacket(i));
+                // player.networkHandler.sendPacket(new UpdateSelectedSlotC2SPacket(i));
                 client.options.hotbarKeys[i].wasPressed();
                 break;
             }
