@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "applehotbaroptimiser",
+  "version": "${version}",
+  "name": "AppleHotbarOptimiser",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/applehotbaroptimiser/logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "org.dimasik.applehotbaroptimiser.Applehotbaroptimiser"
+    ]
+  },
+  "mixins": [
+    "applehotbaroptimiser.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
