@@ -4,7 +4,6 @@ import net.minecraft.client.Keyboard;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.input.KeyInput;
 import net.minecraft.client.network.ClientPlayerEntity;
-import net.minecraft.network.packet.c2s.play.UpdateSelectedSlotC2SPacket;
 import org.lwjgl.glfw.GLFW;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -26,7 +25,6 @@ public class MixinKeyboard {
         for (int i = 0; i < 9; i++) {
             if (client.options.hotbarKeys[i].matchesKey(input)) {
                 player.getInventory().setSelectedSlot(i);
-                // player.networkHandler.sendPacket(new UpdateSelectedSlotC2SPacket(i));
                 client.options.hotbarKeys[i].wasPressed();
                 break;
             }
